@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>किसान साथी - आपकी खेती, हमारा साथ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="kishan.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-logo">
+                <img src="mainLogo.jpeg" alt="किसान साथी Logo">
+            </div>
+            <div class="header-title">
+                <h1>किसान साथी</h1>
+                <p>आपकी खेती, हमारा साथ</p>
+            </div>
+            <div class="header-logout">
+                <a href="/api/logout" class="logout-button">लॉगआउट</a>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <h2>अपनी मिट्टी और मौसम के अनुसार सबसे अच्छी फसल चुनें</h2>
+            <p>बस कुछ जानकारी दें और हमारी AI तकनीक आपको सबसे फायदेमंद फसल बताएगी।</p>
+            <a href="#services" class="cta-button">फसल सुझाव पाएँ</a>
+        </section>
+        <section class="prediction-form-section" id="prediction-form">
+            <h2> अपनी फसल के लिए सुझाव पाएँ </h2>
+            <p> अपनी मिट्टी और खेत की जानकारी नीचे भरें। </p>
+            <form id="crop-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="temperature">तापमान (°C)</label>
+                        <input type="number" step="0.01" id="temperature" placeholder="जैसे: 20.8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="humidity">नमी (%)</label>
+                        <input type="number" step="0.01" id="humidity" placeholder="जैसे: 82" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ph">pH मान</label>
+                        <input type="number" step="0.01" id="ph" placeholder="जैसे: 6.5" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rainfall">बारिश (mm)</label>
+                        <input type="number" step="0.01" id="rainfall" placeholder="जैसे: 202.9" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nitrogen">नाइट्रोजन (N)</label>
+                        <input type="number" id="nitrogen" placeholder="जैसे: 90" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phosphorus">फॉस्फोरस (P)</label>
+                        <input type="number" id="phosphorus" placeholder="जैसे: 42" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="potassium">पोटैशियम (K)</label>
+                        <input type="number" id="potassium" placeholder="जैसे: 43" required>
+                    </div>
+                </div>
+                <div class="helper-buttons">
+    <button type="button" id="fill-weather-btn">🌦️ मेरे यहाँ का मौसम भरें</button>                
+    <button type="button" id="fill-average-btn">🪴(N,P,K) औसत भरें (रिपोर्ट नहीं है तो)</button>
+</div>
+                <button type="submit">सुझाव देखें</button>
+            </form>
+            <div id="result-container"></div>
+        </section>
+
+        <main class="services-main" id="services">
+            <h2 class="section-title">मुख्य सेवाएँ</h2>
+            <div class="services-grid">
+                <a href="kvk-info.html" class="service-button">मिट्टी जाँच कहाँ कराएँ?</a>
+                <a href="#prediction-form" class="service-button" id="ai-salah-link">AI फसल सुझाव</a>
+                <a href="mausam.html" class="service-button" id="weather-link">मौसम की जानकारी</a>
+                <a href="mandi.html" class="service-button">नज़दीकी मंडी भाव</a>
+                <a href="mitti.html" class="service-button">मिट्टी जाँच रिपोर्ट</a>
+                <a href="beej-khad.html" class="service-button">बीज और खाद जानकारी</a>
+                <a href="rog.html" class="service-button">फसल रोग पहचान</a>
+                <a href="yojana.html" class="service-button">सरकारी योजनाएँ</a>
+                <a href="salah.html" class="service-button">विशेषज्ञ से सलाह</a>
+            </div>
+
+            <h2 class="section-title">अन्य जानकारी</h2>
+            <div class="services-grid">
+                 <a href="taknik.html" class="service-button">आधुनिक कृषि तकनीक</a>
+                 <a href="kahaniyan.html" class="service-button">सफल किसानों की कहानियाँ</a>
+                 <a href="samachar.html" class="service-button">कृषि समाचार</a>
+                 <a href="#" class="service-button">हमसे संपर्क करें</a>
+            </div>
+        </main>
+        
+        <footer class="footer">
+            <p>© 2025 किसान साथी | सर्वाधिकार सुरक्षित</p>
+            <p>किसानों को समर्पित एक डिजिटल मंच</p>
+        </footer>
+    </div>
+    <div class="time-widget">
+    आज है: <span id="current-date"></span> | समय: <span id="current-time"></span>
+</div>
+...
+    <footer class="footer">
+        ...
+    </footer>
+    </div>
+
+    <script src="kishan.js"></script> </body>
+</html>
+</body>
+</html>

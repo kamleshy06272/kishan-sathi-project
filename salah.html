@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>विशेषज्ञ से सलाह - किसान साथी</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Is page ke liye khas CSS */
+        .contact-form-container {
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 30px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        .contact-form-container h1 {
+            text-align: center;
+            color: #1b5e20;
+            margin-bottom: 15px;
+        }
+        .contact-form-container p {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #28a745;
+            box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+        }
+        .form-group textarea {
+            resize: vertical; /* User ko textarea ka size badalne ki anumati deta hai */
+        }
+        #salah-form button {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+        #salah-form button:hover {
+            background-color: #218838;
+        }
+        .header-logo img{
+            width: 80px;
+            margin-right: 40px;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            color: #2e7d32;
+            font-weight: 700;
+        }
+
+        .header-title p {
+            font-size: 1rem;
+            color: #555;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 3px solid #28a745;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-logo">
+                <img src="mainLogo.jpeg" alt="किसान साथी Logo">
+            </div>
+            <div class="header-title">
+                <h1>किसान साथी</h1>
+                <p>आपकी खेती, हमारा साथ</p>
+            </div>
+        </header>
+
+        <main class="content-page">
+            <div class="contact-form-container">
+                <h1>विशेषज्ञ से सलाह लें</h1>
+                <p>अपना सवाल नीचे दिए गए फॉर्म में भरें। हमारे कृषि विशेषज्ञ जल्द ही आपसे संपर्क करेंगे।</p>
+                <form id="salah-form">
+                    <div class="form-group">
+                        <label for="name">पूरा नाम:</label>
+                        <input type="text" id="name" placeholder="अपना पूरा नाम यहाँ लिखें" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">मोबाइल नंबर:</label>
+                        <input type="tel" id="mobile" placeholder="अपना 10 अंकों का मोबाइल नंबर डालें" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="question">आपका सवाल:</label>
+                        <textarea id="question" rows="6" placeholder="अपनी समस्या या सवाल विस्तार से लिखें..." required></textarea>
+                    </div>
+                    <button type="submit">सवाल भेजें</button>
+                </form>
+            </div>
+        </main>
+
+        <div style="text-align:center; margin-top: 30px;">
+            <a href="kishan.html" class="cta-button" style="font-size: 1rem; padding: 10px 20px;">वापस जाएं</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('salah-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // Form ko page refresh karne se roko
+            
+            // Yahan par aap form ka data backend par bhej sakte hain.
+            // Abhi ke liye hum ek confirmation message dikha rahe hain.
+            
+            alert('आपका सवाल सफलतापूर्वक भेज दिया गया है। हमारे विशेषज्ञ जल्द ही आपसे संपर्क करेंगे।');
+            
+            // Form ko khali kar dein
+            document.getElementById('salah-form').reset();
+        });
+    </script>
+</body>
+</html>

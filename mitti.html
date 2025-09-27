@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मिट्टी जाँच रिपोर्ट - किसान साथी</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS for the Soil Report Page */
+        .report-image {
+            width: 100%;
+            max-width: 400px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .info-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .info-list li {
+            background: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 4px solid #28a745;
+        }
+        
+        /* Placeholder form styles */
+        .report-form-placeholder {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .report-form-placeholder legend {
+            font-weight: bold;
+            color: #2e7d32;
+            padding: 0 10px;
+            font-size: 1.2rem;
+        }
+
+        .form-grid-placeholder {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .form-grid-placeholder .form-group label {
+            font-weight: bold;
+        }
+
+        .form-grid-placeholder .form-group input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background-color: #e9ecef; /* Greyed out */
+        }
+
+        @media (max-width: 600px) {
+            .form-grid-placeholder {
+                grid-template-columns: 1fr;
+            }
+        }
+        .header-logo img{
+            width: 80px;
+            margin-right: 40px;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            color: #2e7d32;
+            font-weight: 700;
+        }
+
+        .header-title p {
+            font-size: 1rem;
+            color: #555;
+        }
+        .card img{
+            width:1000px;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 3px solid #28a745;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-logo">
+                <img src="mainLogo.jpeg" alt="किसान साथी Logo">
+            </div>
+            <div class="header-title">
+                <h1>किसान साथी</h1>
+                <p>आपकी खेती, हमारा साथ</p>
+            </div>
+        </header>
+
+        <main class="content-page">
+            <h1>मिट्टी जाँच रिपोर्ट को समझें</h1>
+            
+            <div class="card">
+                <h2>रिपोर्ट क्यों ज़रूरी है?</h2>
+                <p>मिट्टी की जाँच रिपोर्ट आपके खेत का हेल्थ कार्ड है। यह बताती है कि आपकी मिट्टी में कौन से पोषक तत्व (जैसे N, P, K) कितनी मात्रा में हैं और कौन सी खाद डालनी चाहिए। इससे आप अनावश्यक खर्च से बचते हैं और पैदावार भी बढ़ती है।</p>
+            </div>
+
+            <div class="card">
+                <h2>रिपोर्ट में क्या देखें?</h2>
+                <img src="soilHelth.jpeg" alt="Soil Health Card Sample" class="report-image">
+                <ul class="info-list">
+                    <li><strong>नाइट्रोजन (N):</strong> पौधों की पत्तियों और बढ़वार के लिए ज़रूरी।</li>
+                    <li><strong>फॉस्फोरस (P):</strong> जड़ों के विकास और फल-फूल के लिए ज़रूरी।</li>
+                    <li><strong>पोटैशियम (K):</strong> पौधों को बीमारियों से लड़ने की ताकत देता है।</li>
+                    <li><strong>pH मान:</strong> यह बताता है कि मिट्टी अम्लीय (acidic) है या क्षारीय (alkaline)। ज़्यादातर फसलों के लिए 6.5 से 7.5 pH सबसे अच्छा होता है।</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>अपनी रिपोर्ट यहाँ दर्ज करें (जल्द आ रहा है)</h2>
+                <p>भविष्य में आप अपनी रिपोर्ट की वैल्यू यहाँ सेव कर पाएंगे ताकि आपको बार-बार जानकारी न डालनी पड़े। आपकी रिपोर्ट में जानकारी कुछ इस तरह दिखेगी:</p>
+                <fieldset class="report-form-placeholder">
+                    <legend>सैंपल रिपोर्ट</legend>
+                    <div class="form-grid-placeholder">
+                        <div class="form-group">
+                            <label>नाइट्रोजन (kg/ha)</label>
+                            <input type="text" value="120" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label>फॉस्फोरस (kg/ha)</label>
+                            <input type="text" value="45" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label>पोटैशियम (kg/ha)</label>
+                            <input type="text" value="50" disabled>
+                        </div>
+                        <div class="form-group">
+                            <label>pH मान</label>
+                            <input type="text" value="7.2" disabled>
+                        </div>
+                    </div>
+                </fieldset>
+            </div>
+        </main>
+
+        <div style="text-align:center; margin-top: 30px;">
+            <a href="kishan.html" class="cta-button" style="font-size: 1rem; padding: 10px 20px;">वापस जाएं</a>
+        </div>
+    </div>
+</body>
+</html>

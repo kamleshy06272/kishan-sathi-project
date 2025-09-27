@@ -1,0 +1,327 @@
+/* ===== GLOBAL STYLES & FONT ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    background-color: #f4f8f4; 
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 3px solid #28a745; 
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.header-logo img {
+    width: 60px;
+    margin-right: 20px;
+}
+
+.header-title h1 {
+    font-size: 2.2rem;
+    color: #2e7d32;
+    font-weight: 700;
+}
+
+.header-title p {
+    font-size: 1rem;
+    color: #555;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #05eb17;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.hero-section h2 {
+    font-size: 1.8rem;
+    color: #1b5e20; 
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 1.1rem;
+    color: #4d1616; 
+    margin-bottom: 25px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #2d682f; 
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #45a049; 
+    transform: scale(1.05);
+}
+
+/* ===== MAIN SERVICES GRID ===== */
+.section-title {
+    text-align: center;
+    font-size: 1.6rem;
+    color: #333;
+    background-color: #f1f1f1;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* डेस्कटॉप पर 4 कॉलम */
+    gap: 15px;
+}
+
+.service-button {
+    background-color: #2e7d32; /* गहरा हरा */
+    color: white;
+    text-decoration: none;
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
+.service-button:hover {
+    background-color: #388e3c;
+    transform: translateY(-5px); /* बटन ऊपर उठेगा */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* ===== RESPONSIVE DESIGN (मोबाइल और टैबलेट के लिए) ===== */
+
+/* टैबलेट के लिए */
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 कॉलम */
+    }
+}
+
+/* बड़े मोबाइल के लिए */
+@media (max-width: 768px) {
+    .header-title h1 {
+        font-size: 1.8rem;
+    }
+    .hero-section h2 {
+        font-size: 1.5rem;
+    }
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 कॉलम */
+    }
+}
+
+/* छोटे मोबाइल फोन के लिए */
+@media (max-width: 576px) {
+    .container {
+        margin: 0;
+        padding: 15px;
+        border-radius: 0;
+    }
+    .services-grid {
+        grid-template-columns: 1fr; /* 1 कॉलम */
+    }
+}
+/* Time Widget Style */
+.time-widget {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 5px;
+}
+/* Form Section Styling */
+.prediction-form-section {
+    background-color: #83e55b;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.prediction-form-section h2 {
+    color: #1b5e20;
+    margin-bottom: 10px;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 20px 0;
+}
+.form-group {
+    text-align: left;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+#crop-form button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#crop-form button:hover {
+    background-color: #218838;
+}
+#result-container {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Responsive adjustments for the form */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* New Content Page Styling */
+.content-page {
+    padding: 20px;
+}
+.content-page h1 {
+    text-align: center;
+    color: #1b5e20;
+    margin-bottom: 30px;
+}
+.card {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.card h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+.card a {
+    color: #fff;
+    background-color: #28a745;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+}
+/* Contact Form specific styles */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-form .form-group {
+    margin-bottom: 15px;
+}
+.contact-form button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    width: 100%;
+}
+/* Helper Buttons inside the form */
+.helper-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.helper-buttons button {
+    flex-grow: 1;
+    background-color: #5c6bc0; /* Different color */
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.helper-buttons button:hover {
+    background-color: #3f51b5;
+}
+.header {
+    position: relative;
+}
+.header-logout {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.logout-button {
+    background-color: #f44336;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}

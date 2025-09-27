@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>मौसम की जानकारी - किसान साथी</title>
+    <link rel="stylesheet" href="style.css"> <style>
+        /* Is page ke liye alag se thodi CSS */
+        .weather-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .weather-container h1 {
+            color: #1b5e20;
+            margin-bottom: 20px;
+        }
+        .weather-search input {
+            width: 70%;
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 25px 0 0 25px;
+            border: 1px solid #ccc;
+        }
+        .weather-search button {
+            padding: 12px 20px;
+            font-size: 1rem;
+            border: none;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+            border-radius: 0 25px 25px 0;
+            margin-left: -5px;
+        }
+        #weather-result {
+            margin-top: 30px;
+            font-size: 1.2rem;
+        }
+        .header-logo img{
+            width: 80px;
+            margin-right: 40px;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            color: #2e7d32;
+            font-weight: 700;
+        }
+
+        .header-title p {
+            font-size: 1rem;
+            color: #555;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 3px solid #28a745;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-logo">
+                <img src="mainLogo.jpeg" alt="किसान साथी Logo">
+            </div>
+            <div class="header-title">
+                <h1>किसान साथी</h1>
+                <p>आपकी खेती, हमारा साथ</p>
+            </div>
+        </header>
+
+        <div class="weather-container">
+            <h1>मौसम की जानकारी</h1>
+            <div class="weather-search">
+                <input type="text" id="city-input" placeholder="अपने शहर का नाम डालें (जैसे Patna)">
+                <button id="search-btn">खोजें</button>
+            </div>
+            <div id="weather-result">
+                </div>
+        </div>
+
+        <div style="text-align:center; margin-top: 20px;">
+            <a href="kishan.html" class="cta-button" style="font-size: 1rem; padding: 10px 20px;">वापस जाएं</a>
+        </div>
+    </div>
+
+    <script src="mausam.js"></script>
+</body>
+</html>

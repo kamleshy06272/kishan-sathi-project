@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>नया अकाउंट बनाएं - किसान साथी</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        body{font-family:'Noto Sans Devanagari',sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;margin:0;background:linear-gradient(135deg,#e8f5e9,#c8e6c9)}.login-container{background-color:#fff;padding:40px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);width:100%;max-width:400px;text-align:center}.login-header{margin-bottom:30px}.login-header img{width:80px;margin-bottom:10px}.login-header h1{color:#1b5e20;font-size:2rem;margin:0}.form-group{margin-bottom:20px;text-align:left}.form-group label{display:block;margin-bottom:8px;font-weight:700;color:#333}.form-group input{width:100%;padding:12px;border-radius:5px;border:1px solid #ccc;font-size:1rem;box-sizing:border-box}#signup-btn{background-color:#28a745;color:#fff;padding:12px 30px;border:none;border-radius:50px;font-size:1.1rem;font-weight:700;cursor:pointer;width:100%;transition:background-color .3s}#signup-btn:hover{background-color:#218838}#message{margin-top:15px}
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-header">
+            <img src="https://i.imgur.com/gAm92Az.png" alt="किसान साथी Logo">
+            <h1>नया अकाउंट बनाएं</h1>
+        </div>
+        <form id="signup-form">
+            <div class="form-group">
+                <label for="email">ईमेल आईडी:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">पासवर्ड:</label>
+                <input type="password" id="password" required>
+            </div>
+            <button type="submit" id="signup-btn">अकाउंट बनाएं</button>
+            <p id="message"></p>
+        </form>
+        <p style="margin-top:20px;">पहले से अकाउंट है? <a href="/">लॉगिन करें</a></p>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>

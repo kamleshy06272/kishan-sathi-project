@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आधुनिक कृषि तकनीक - किसान साथी</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .tech-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+        }
+        @media (min-width: 768px) {
+            .tech-card {
+                flex-direction: row;
+            }
+            .tech-card.reverse {
+                flex-direction: row-reverse;
+            }
+        }
+        .tech-card-img {
+            flex-shrink: 0;
+            width: 100%;
+        }
+        @media (min-width: 768px) {
+            .tech-card-img {
+                width: 300px;
+            }
+        }
+        .tech-card-img img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .tech-card-content {
+            padding: 25px;
+        }
+        .tech-card-content h3 {
+            color: #2e7d32;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+        .tech-card-content p {
+            line-height: 1.7;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            </header>
+
+        <main class="content-page">
+            <h1>आधुनिक कृषि तकनीक</h1>
+            <p>खेती में नई तकनीकों का प्रयोग करके पैदावार बढ़ाएं और लागत घटाएं।</p>
+            
+            <div class="tech-card">
+                <div class="tech-card-img">
+                    <img src="Drip Irrigation.jpeg" alt="Drip Irrigation">
+                </div>
+                <div class="tech-card-content">
+                    <h3>ड्रिप सिंचाई (Drip Irrigation)</h3>
+                    <p>यह सिंचाई की एक उत्तम विधि है जिसमें पानी को बूंद-बूंद करके सीधे पौधों की जड़ों तक पहुंचाया जाता है। इससे 70% तक पानी की बचत होती है और खरपतवार भी कम होते हैं।</p>
+                </div>
+            </div>
+            
+            <div class="tech-card reverse">
+                 <div class="tech-card-img">
+                    <img src="drone agre.jpeg" alt="Drone in Agriculture">
+                </div>
+                <div class="tech-card-content">
+                    <h3>ड्रोन का उपयोग</h3>
+                    <p>कृषि ड्रोन का उपयोग कीटनाशकों और तरल उर्वरकों के छिड़काव के लिए किया जाता है। इससे समय की बचत होती है और छिड़काव भी एक समान होता है, जो पारंपरिक तरीकों से संभव नहीं है।</p>
+                </div>
+            </div>
+
+            <div class="tech-card">
+                 <div class="tech-card-img">
+                    <img src="plyhouse farming.jpg" alt="Polyhouse Farming">
+                </div>
+                <div class="tech-card-content">
+                    <h3>पॉलीहाउस फार्मिंग</h3>
+                    <p>पॉलीहाउस में किसान बेमौसमी सब्जियों और फूलों की खेती कर सकते हैं। यह पौधों को खराब मौसम, कीटों और बीमारियों से बचाता है, जिससे उपज की गुणवत्ता और मात्रा दोनों में वृद्धि होती है।</p>
+                </div>
+            </div>
+        </main>
+        
+        <div style="text-align:center; margin-top: 30px;">
+            <a href="kishan.html" class="cta-button" style="font-size: 1rem; padding: 10px 20px;">वापस जाएं</a>
+        </div>
+    </div>
+</body>
+</html>
